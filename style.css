@@ -1,0 +1,487 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    background: #FFF7ED;
+    color: #431407;
+}
+
+/* --- KHUNG TRANG CHUNG (TV1-auth-admin/index.php & user.php) --- */
+.landing-page,
+.user-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 14px 32px;
+    background: #FFEDD5;
+    border-bottom: 1px solid #FDBA74;
+}
+
+.header-left,
+.header-nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+    color: #431407;
+}
+
+.user-greeting {
+    font-size: 14px;
+    color: #7C2D12;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 14px 20px;
+    background: #FFEDD5;
+    border-top: 1px solid #FDBA74;
+    color: #7C2D12;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* --- NÚT ĐIỀU HƯỚNG & ĐĂNG XUẤT --- */
+.nav-btn,
+.btn-logout {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.nav-btn {
+    background: #FFFFFF;
+    color: #7C2D12;
+    border: 1px solid #FDBA74;
+}
+
+.nav-btn.active {
+    background: #FB923C;
+    color: #FFFFFF;
+    border-color: #FB923C;
+}
+
+.btn-logout {
+    background: #F87171;
+    color: #FFFFFF;
+    border: 1px solid #F87171;
+}
+
+/* --- TRANG ĐĂNG NHẬP & ĐĂNG KÝ (TV1-auth-admin/index.php) --- */
+.hero {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    padding: 24px 20px;
+}
+
+.auth-card {
+    background: #FFFFFF;
+    border: 1px solid #FDBA74;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 360px;
+    padding: 26px 24px;
+}
+
+.auth-card h2 {
+    text-align: center;
+    margin-bottom: 18px;
+    color: #431407;
+    font-size: 20px;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #7C2D12;
+}
+
+.form-group input,
+.inline-form input {
+    padding: 9px 12px;
+    background: #FFFFFF;
+    border: 1px solid #FDBA74;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #431407;
+    outline: none;
+}
+
+.form-group input {
+    width: 100%;
+}
+
+.form-group input:focus,
+.inline-form input:focus {
+    border-color: #FB923C;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 10px;
+    background: #FB923C;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 4px;
+}
+
+/* --- TRANG USER (user.php) --- */
+.user-main {
+    flex: 1;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 28px 20px;
+}
+
+.module-box {
+    background: #FFFFFF;
+    border: 1px solid #FDBA74;
+    border-radius: 8px;
+    padding: 28px 24px;
+}
+
+.module-box h2 {
+    font-size: 20px;
+    color: #431407;
+    margin-bottom: 8px;
+}
+
+.module-box p {
+    font-size: 14px;
+    color: #7C2D12;
+    line-height: 1.6;
+}
+
+/* --- TRANG ADMIN (TV1-auth-admin/admin.php) --- */
+.center-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.admin-card {
+    background: #FFFFFF;
+    border: 1px solid #FDBA74;
+    border-radius: 8px;
+    width: 70%;
+    height: 70vh;
+    padding: 22px 24px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #FDBA74;
+    margin-bottom: 14px;
+}
+
+.admin-header h1 {
+    font-size: 20px;
+    color: #431407;
+}
+
+.admin-welcome {
+    font-size: 13px;
+    color: #7C2D12;
+    margin-top: 2px;
+}
+
+.admin-body {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.crud-box {
+    background: #FFEDD5;
+    border: 1px solid #FDBA74;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+}
+
+.crud-box-edit {
+    border-color: #FB923C;
+}
+
+.crud-box h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+    color: #431407;
+}
+
+.inline-form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.inline-form input {
+    flex: 1;
+    min-width: 170px;
+}
+
+.btn-primary,
+.btn-success,
+.btn-cancel {
+    padding: 9px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-primary,
+.btn-success {
+    background: #FB923C;
+    color: #FFFFFF;
+}
+
+.btn-cancel {
+    background: #FFFFFF;
+    color: #7C2D12;
+    border: 1px solid #FDBA74;
+}
+
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #FFFFFF;
+    border: 1px solid #FDBA74;
+    font-size: 14px;
+}
+
+.user-table th,
+.user-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #FDBA74;
+    text-align: left;
+}
+
+.user-table thead th {
+    background: #FFEDD5;
+    color: #431407;
+    font-weight: 600;
+    position: sticky;
+    top: 0;
+}
+
+.btn-action {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    margin-right: 4px;
+}
+
+.btn-edit {
+    background: #FFEDD5;
+    color: #7C2D12;
+    border: 1px solid #FDBA74;
+}
+
+.btn-delete {
+    background: #F87171;
+    color: #FFFFFF;
+}
+
+.empty-row {
+    text-align: center;
+    color: #7C2D12;
+    padding: 20px;
+}
+
+/* [FIX TÍCH HỢP]: Bổ sung các class nền dùng chung cho TV2, TV3, TV4 trong phạm vi 
+.user-main để tránh bị rule * { padding: 0; margin: 0; } làm vỡ hiển thị và cô lập hoàn toàn khỏi TV1
+*/
+
+.user-main .module-card {
+    /* [FIX TÍCH HỢP]: Khung card chứa từng phân hệ trong user.php */
+    background: #FFFFFF;
+    border: 1px solid #FDBA74;
+    border-radius: 8px;
+    padding: 24px;
+    max-width: 100%;
+}
+
+.user-main .module-title {
+    /* [FIX TÍCH HỢP]: Tiêu đề từng phân hệ TV2, TV3, TV4 */
+    font-size: 20px;
+    color: #431407;
+    margin-bottom: 16px;
+}
+
+.user-main .form-control {
+    /* [FIX TÍCH HỢP]: Ô nhập liệu dùng chung cho TV2, TV3, TV4 */
+    width: 100%;
+    padding: 9px 12px;
+    background: #FFFFFF;
+    border: 1px solid #FDBA74;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #431407;
+    font-family: inherit;
+    outline: none;
+}
+
+.user-main textarea.form-control {
+    /* [FIX TÍCH HỢP]: Chiều cao mặc định cho textarea nhật ký */
+    min-height: 100px;
+    resize: vertical;
+}
+
+.user-main .form-control:focus {
+    /* [FIX TÍCH HỢP]: Viền khi focus ô nhập liệu */
+    border-color: #FB923C;
+}
+
+.user-main .search-bar {
+    /* [FIX TÍCH HỢP]: Thanh tìm kiếm dùng chung cho TV2 và TV4 */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.user-main .search-bar .form-control {
+    /* [FIX TÍCH HỢP]: Ô input giãn đều trong thanh tìm kiếm */
+    flex: 1;
+    min-width: 120px;
+}
+
+.user-main .btn {
+    /* [FIX TÍCH HỢP]: Lớp nút dùng chung cho TV2, TV3, TV4 */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid transparent;
+    cursor: pointer;
+    font-family: inherit;
+    line-height: 1.2;
+}
+
+.user-main .btn-primary {
+    /* [FIX TÍCH HỢP]: Nút chính */
+    background: #FB923C;
+    color: #FFFFFF;
+    border-color: #FB923C;
+}
+
+.user-main .btn-soft {
+    /* [FIX TÍCH HỢP]: Nút phụ nhẹ */
+    background: #FFEDD5;
+    color: #7C2D12;
+    border-color: #FDBA74;
+}
+
+.user-main .btn-outline {
+    /* [FIX TÍCH HỢP]: Nút viền */
+    background: #FFFFFF;
+    color: #7C2D12;
+    border-color: #FDBA74;
+}
+
+.user-main .btn-danger {
+    /* [FIX TÍCH HỢP]: Nút xóa */
+    background: #F87171;
+    color: #FFFFFF;
+    border-color: #F87171;
+}
+
+.user-main .btn-sm {
+    /* [FIX TÍCH HỢP]: Kích thước nút nhỏ trong danh sách */
+    padding: 5px 10px;
+    font-size: 13px;
+}
+
+.user-main .empty-state {
+    /* [FIX TÍCH HỢP]: Khung thông báo danh sách trống */
+    text-align: center;
+    padding: 20px;
+    color: #7C2D12;
+    background: #FFF7ED;
+    border: 1px dashed #FDBA74;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.user-main .pagination {
+    /* [FIX TÍCH HỢP]: Thanh phân trang dùng chung cho TV2 và TV3 */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 16px;
+    justify-content: center;
+}
+
+.user-main .page-link {
+    /* [FIX TÍCH HỢP]: Nút số trang */
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: 1px solid #FDBA74;
+    background: #FFFFFF;
+    color: #7C2D12;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.user-main .page-link.active {
+    /* [FIX TÍCH HỢP]: Nút trang đang chọn */
+    background: #FB923C;
+    color: #FFFFFF;
+    border-color: #FB923C;
+}

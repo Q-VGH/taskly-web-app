@@ -1,0 +1,144 @@
+/* =========================================================================
+ * Tệp: TV2-tasks/tasks.css
+ * Người phụ trách: Nguyễn Minh Hào (TV2)
+ * Mô tả: File CSS riêng cho giao diện chức năng Quản lý nhiệm vụ (Tasks - Phần C.2.1).
+ * ========================================================================= */
+
+.tasks-add-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.tasks-add-form .form-control {
+    flex: 1;
+}
+
+.tasks-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #f3dfd1;
+    background-color: #ffffff;
+    transition: background-color 0.15s;
+}
+
+.task-item:hover {
+    background-color: #fffaf6;
+}
+
+/* Nhiệm vụ đang được ghim lên đầu danh sách */
+.task-item.is-pinned {
+    background-color: #fff4eb;
+    border-color: #ffb88c;
+}
+
+.task-left {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    flex: 1;
+    min-width: 0;
+}
+
+/* Nút tròn bên trái dùng để đánh dấu hoàn thành / bỏ hoàn thành */
+.task-check-btn {
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    border-radius: 50%;
+    border: 2px solid #ff8c5a;
+    background-color: #ffffff;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-top: 2px;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.task-check-btn:hover {
+    background-color: #fff0e5;
+}
+
+.task-check-btn.is-done {
+    background-color: #ff8c5a;
+    border-color: #ff8c5a;
+    color: #ffffff;
+}
+
+.task-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.task-desc {
+    font-size: 15px;
+    color: #3b2b27;
+    word-break: break-word;
+}
+
+/* Khi hoàn thành: gạch ngang và làm mờ toàn bộ mô tả */
+.task-desc.is-done {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+.task-date {
+    font-size: 12px;
+    color: #8c726b;
+    margin-top: 3px;
+}
+
+/* Form sửa trực tiếp mô tả nhiệm vụ ngay trên danh sách */
+.task-edit-form {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    margin-top: 6px;
+    flex-wrap: wrap;
+}
+
+.task-edit-form .form-control {
+    flex: 1;
+    min-width: 180px;
+    padding: 6px 10px;
+}
+
+.task-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+}
+
+.task-pin-btn.is-pinned {
+    background-color: #ff8c5a;
+    color: #ffffff;
+}
+
+@media (max-width: 768px) {
+    .task-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .task-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+}

@@ -1,0 +1,51 @@
+<section class="module-card">
+    <h2 class="module-title">Quản lý nhật ký (Journals)</h2>
+
+    <form action="TV4-journals/journals_action.php" method="POST" class="journal-add-form">
+        <div class="form-group">
+            <label for="journal-title">Tiêu đề nhật ký</label>
+            <input type="text" id="journal-title" name="title" class="form-control" maxlength="255" required placeholder="Nhập tiêu đề...">
+        </div>
+        <div class="form-group">
+            <label for="journal-content">Nội dung mô tả</label>
+            <textarea id="journal-content" name="content" class="form-control" required placeholder="Viết suy nghĩ hoặc ghi chú của bạn hôm nay..."></textarea>
+        </div>
+        <div class="journal-form-actions">
+            <input type="submit" name="btnAdd" class="btn btn-primary" value="Thêm">
+            <input type="reset" class="btn btn-outline" value="Nhập lại">
+        </div>
+    </form>
+
+    <!-- [FIX TÍCH HỢP]: Đổi action tìm kiếm từ dashboard.php sang user.php để giữ nguyên trang khung -->
+    <form action="user.php" method="GET" class="search-bar">
+        <input type="hidden" name="tab" value="journals">
+        <input type="text" name="keyword" class="form-control" value="{{KEYWORD}}" placeholder="Tìm kiếm nhật ký theo tiêu đề...">
+        <input type="submit" class="btn btn-soft" value="Tìm kiếm">
+        <!-- [FIX TÍCH HỢP]: Đổi link hủy tìm kiếm sang user.php?tab=journals -->
+        <a href="user.php?tab=journals" class="btn btn-outline">Hủy tìm kiếm</a>
+    </form>
+
+    {{EMPTY_MESSAGE}}
+    
+    <ul class="journals-list">
+        {{JOURNAL_ROWS}}
+    </ul>
+</section>
+<script>
+    function luuViTri() {
+        sessionStorage.setItem('journalScroll', window.scrollY);
+    }
+    document.querySelectorAll('.journals-list a').forEach(function(link) {
+        link.addEventListener('click', luuViTri);
+    });
+    document.querySelectorAll('.journals-list form').forEach(function(form) {
+        form.addEventListener('submit', luuViTri);
+    });
+    window.addEventListener('load', function() {
+        let vitri = sessionStorage.getItem('journalScroll');
+        if (vitri !== null) {
+            window.scrollTo(0, Number(vitri));
+            sessionStorage.removeItem('journalScroll');
+        }
+    });
+</script>

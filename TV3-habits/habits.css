@@ -1,0 +1,110 @@
+.habits-add-form,
+.habits-search-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.habits-add-form .form-control,
+.habits-search-form .form-control {
+    flex: 1;
+}
+
+.habits-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.habit-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #f3dfd1;
+    background-color: #ffffff;
+}
+
+.habit-item:hover {
+    background-color: #fffaf6;
+}
+
+.habit-left {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    flex: 1;
+}
+
+.habit-checkin-btn {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 2px solid #ff8c5a;
+    background-color: #ffffff;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-top: 2px;
+}
+
+.habit-checkin-btn:hover {
+    background-color: #fff0e5;
+}
+
+.habit-checkin-btn.is-checked {
+    background-color: #ff8c5a;
+    border-color: #ff8c5a;
+    color: #ffffff;
+}
+
+.habit-checkin-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.75;
+}
+
+.habit-body {
+    flex: 1;
+}
+
+.habit-desc {
+    font-size: 15px;
+    color: #3b2b27;
+}
+
+.habit-desc.is-checked {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+.habit-edit-form {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    margin-top: 4px;
+}
+
+.habit-edit-form .form-control {
+    flex: 1;
+    padding: 6px 10px;
+}
+
+.habit-right {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.habit-streak-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    background-color: #ffe8d6;
+    color: #b55122;
+    font-size: 13px;
+    font-weight: 700;
+}
